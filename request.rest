@@ -1,0 +1,23 @@
+POST http://localhost:8001/api/generate-document/kkp
+Content-Type: application/json
+
+{
+  "kepada": "Bapak/Ibu Pimpinan Pt. Ide Kreatif Asia",
+  "tempat_tujuan": "Pt. Ide Kreatif Asia",
+  "nama_prodi": "Informatika",
+  "nama_ttd" : "Bapak Dekan",
+  "tableData": [
+    {
+      "nama_mahasiswa": "Muhammad Ikhsan Nur",
+      "nim": "105841100820"
+    },
+    {
+      "nama_mahasiswa": "Lis Indriani",
+      "nim": "105841108020"
+    },
+    {
+      "nama_mahasiswa": "Rizka Adrianingsih",
+      "nim": "105841108520"
+    }
+  ]
+}

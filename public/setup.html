@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Setup Instructions - Generator Dokumen KKP</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; text-align: center; }
+        h2 { color: #666; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .step { background: #f8f9fa; padding: 15px; margin: 15px 0; border-radius: 5px; border-left: 4px solid #007bff; }
+        .success { background: #d4edda; border-left-color: #28a745; }
+        .warning { background: #fff3cd; border-left-color: #ffc107; }
+        .danger { background: #f8d7da; border-left-color: #dc3545; }
+        code { background: #e9ecef; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; }
+        .btn { display: inline-block; background: #007bff; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; margin: 10px 5px; }
+        .btn:hover { background: #0056b3; }
+        .center { text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Setup Generator Dokumen KKP</h1>
+        
+        <div class="success">
+            <h3>✅ GOOD NEWS!</h3>
+            <p>Web application sudah ready to use! Server sudah running di <strong>http://localhost:8000</strong></p>
+        </div>
+
+        <h2>📋 Quick Start</h2>
+        
+        <div class="step">
+            <h4>1. Akses Web Application</h4>
+            <p>Buka browser dan kunjungi: <code>http://localhost:8000</code></p>
+        </div>
+
+        <div class="step">
+            <h4>2. Isi Form Data</h4>
+            <p>Form sudah otomatis ter-isi dengan sample data untuk testing cepat!</p>
+            <ul>
+                <li><strong>Kepada:</strong> Bapak/Ibu Pimpinan PT. Ide Kreatif Asia</li>
+                <li><strong>Program Studi:</strong> Informatika</li>
+                <li><strong>Data Mahasiswa:</strong> Muhammad Ikhsan Nur (sample)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h4>3. Generate Dokumen</h4>
+            <p>Klik tombol <strong>"Generate Dokumen & QR Code"</strong> dan tunggu 3-5 detik</p>
+        </div>
+
+        <div class="step">
+            <h4>4. Download & Print</h4>
+            <p>Setelah sukses, Anda bisa:</p>
+            <ul>
+                <li>📄 <strong>Download DOCX</strong> - File Microsoft Word</li>
+                <li>🔴 <strong>Download PDF</strong> - File PDF siap print</li>
+                <li>📱 <strong>Download QR Code</strong> - QR Code terpisah</li>
+                <li>🖨️ <strong>Print Dokumen</strong> - Print langsung</li>
+            </ul>
+        </div>
+
+        <h2>📁 File Location</h2>
+        
+        <div class="step">
+            <h4>Generated Files Tersimpan Di:</h4>
+            <ul>
+                <li><code>be/templates/output/</code> - File DOCX & PDF</li>
+                <li><code>be/templates/qr-code/</code> - QR Code images</li>
+            </ul>
+        </div>
+
+        <h2>🔧 Features</h2>
+        
+        <div class="step">
+            <h4>✨ Web Interface Features:</h4>
+            <ul>
+                <li>🎨 <strong>Beautiful UI</strong> - Bootstrap 5 responsive design</li>
+                <li>📝 <strong>Dynamic Form</strong> - Add/remove multiple students</li>
+                <li>⚡ <strong>Real-time Processing</strong> - Live progress indicators</li>
+                <li>🔐 <strong>QR Code Security</strong> - AES-256 encrypted data</li>
+                <li>📱 <strong>Mobile Friendly</strong> - Works on all devices</li>
+            </ul>
+        </div>
+
+        <div class="warning">
+            <h4>⚠️ PDF Conversion Note:</h4>
+            <p>Untuk fitur PDF, pastikan <strong>LibreOffice</strong> terinstall di system:</p>
+            <ul>
+                <li><strong>Windows:</strong> Download dari <a href="https://libreoffice.org" target="_blank">libreoffice.org</a></li>
+                <li><strong>Linux:</strong> <code>sudo apt-get install libreoffice</code></li>
+                <li><strong>macOS:</strong> <code>brew install libreoffice</code></li>
+            </ul>
+            <p>Tanpa LibreOffice, fitur PDF akan disabled tapi DOCX tetap berfungsi normal.</p>
+        </div>
+
+        <h2>🛡️ Security Features</h2>
+        
+        <div class="step">
+            <h4>🔒 QR Code Security:</h4>
+            <ul>
+                <li><strong>AES-256-CBC Encryption</strong> - Military grade encryption</li>
+                <li><strong>Data Compression</strong> - Pako deflate untuk optimasi</li>
+                <li><strong>Digital Signature</strong> - HMAC-SHA256 validation</li>
+                <li><strong>Integrity Check</strong> - Deteksi modifikasi data</li>
+            </ul>
+        </div>
+
+        <h2>📞 Troubleshooting</h2>
+        
+        <div class="danger">
+            <h4>🚨 Jika Ada Masalah:</h4>
+            <ol>
+                <li><strong>Server Error:</strong> Pastikan port 8000 tidak digunakan aplikasi lain</li>
+                <li><strong>File Not Found:</strong> Periksa folder permissions di <code>templates/</code></li>
+                <li><strong>QR Code Error:</strong> Pastikan <code>SECRET_KEY</code> ada di <code>.env</code> file</li>
+                <li><strong>PDF Gagal:</strong> Install LibreOffice atau gunakan DOCX</li>
+            </ol>
+        </div>
+
+        <div class="center">
+            <h3>🎉 Ready to Go!</h3>
+            <a href="http://localhost:8000" class="btn" target="_blank">🚀 Buka Web Application</a>
+            <a href="http://localhost:8000/api/generate-document/kkp" class="btn" style="background: #28a745;">📡 Test API Endpoint</a>
+        </div>
+
+        <hr style="margin: 40px 0;">
+        
+        <div class="center">
+            <p><small>
+                <strong>Generator Dokumen KKP v2.0</strong><br>
+                Powered by Node.js, Express.js & Bootstrap 5<br>
+                Created with ❤️ by <strong>Mr. San</strong>
+            </small></p>
+        </div>
+    </div>
+</body>
+</html>
